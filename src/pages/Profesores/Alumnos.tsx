@@ -1,0 +1,3 @@
+import { useEffect, useState } from "react";
+import { api } from "../../services/api";
+export default function Alumnos(){const [alumnos,setAlumnos]=useState<any[]>([]);useEffect(()=>{api.alumnos().then(setAlumnos).catch(console.error)},[]);return <div className="shell"><section className="panel"><h1>Alumnos</h1><p className="muted">Se muestran los primeros 200 alumnos de la base.</p><div className="table-wrap"><table><thead><tr><th>Matrícula</th><th>Nombre</th><th>Activo</th></tr></thead><tbody>{alumnos.map(a=><tr key={a.matricula}><td>{a.matricula}</td><td>{a.nombre}</td><td>{a.activo ? "Sí":"No"}</td></tr>)}</tbody></table></div></section></div>}
