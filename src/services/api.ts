@@ -1,4 +1,4 @@
-const API_URL = import.meta.env.VITE_API_URL || "https://calificaciones-api.alanomar2006.workers.dev";
+const API_URL = import.meta.env.VITE_API_URL || "https://sgc-backend.juarezefren.workers.dev";
 const AUTH_TOKEN_KEY = "calificaciones_auth_token";
 const AUTH_PROFESOR_KEY = "calificaciones_auth_profesor";
 const AUTH_ADMIN_KEY = "calificaciones_auth_admin";

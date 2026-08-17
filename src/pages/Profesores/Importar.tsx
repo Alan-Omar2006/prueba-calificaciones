@@ -4,7 +4,7 @@ import { getAuthToken } from "../../services/api";
 
 const API_URL =
   import.meta.env.VITE_API_URL ||
-  "https://calificaciones-api.alanomar2006.workers.dev";
+  "https://sgc-backend.juarezefren.workers.dev";
 
 type ResultadoImportacion = {
   ok?: boolean;
